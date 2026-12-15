@@ -1,0 +1,6 @@
+ProductID,ProductName,Manual_SoldQty,Model_SoldQty,Manual_ReturnQty,Model_ReturnQty,Manual_Refund,Manual_ReturnRatePct,Model_ReturnRatePct,Exact_Match
+SKU307,Running Sneakers,465,465,85,85,7225.0,18.28,18.28,True
+SKU308,Leather Chelsea Boots,442,442,74,74,9620.0,16.74,16.74,True
+SKU304,Linen Summer Dress,459,459,76,76,5168.0,16.56,16.56,True
+SKU301,Slim Fit Denim Jeans,469,469,75,75,4050.0,15.99,15.99,True
+SKU321,Wall Mirror 24-inch,429,429,63,63,4788.0,14.69,14.69,True

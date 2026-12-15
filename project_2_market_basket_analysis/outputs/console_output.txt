@@ -1,0 +1,46 @@
+﻿
+--- 01_generate_raw_data.py ---
+[P4] Generated raw basket dataset: C:\Users\tript\Downloads\HCL Project\project_2_market_basket_analysis\data\raw\retail_baskets_raw.csv
+[P4] Total raw rows: 6,077 | Columns: ['BasketID', 'TransactionDate', 'CustomerID', 'ProductID', 'ProductName', 'Category', 'StoreChannel', 'Quantity', 'UnitPrice']
+BasketID     TransactionDate CustomerID ProductID      ProductName Category StoreChannel  Quantity  UnitPrice
+BSK21198 2025-06-14 21:00:00   CUST3112    SKU215        Raw Honey   Pantry     In-Store         1       7.80
+BSK20101 2025-12-13 15:00:00   CUST3376    SKU201    Artisan Bread      NaN       Online         3       4.50
+BSK20118 2025-01-15 21:00:00   CUST3281    SKU211   Marinara Sauce   Pantry     In-Store         2       4.75
+BSK21329 2025-02-08 11:00:00   CUST3120    SKU213 Basmati Rice 2kg   Pantry     In-Store         3       8.50
+BSK20192 2025-06-08 14:00:00   CUST3197    SKU216   Tortilla Chips   Snacks     In-Store         3       3.90
+
+--- 02_clean_and_transform.py ---
+[CLEAN] Market Basket Data Quality Summary:
+  - raw_rows: 6077
+  - imputed_missing_category: 40
+  - removed_exact_duplicates: 126
+  - dropped_missing_basketid: 40
+  - dropped_missing_productid: 30
+  - dropped_invalid_quantity_le_0: 30
+  - dropped_invalid_unitprice_le_0: 30
+  - collapsed_duplicate_basket_lines: 86
+  - cleaned_basket_lines: 5735
+  - distinct_valid_baskets: 2087
+  - single_item_baskets: 449
+  - multi_item_baskets: 1638
+
+--- 03_analysis_and_validation.py ---
+[MBA] Checked 320 item pairs: SQL self-join vs Python counts 100% AGREE (0 mismatches).
+[MBA] Single-item baskets: 449 | Rare SKUs (<15 baskets): 4
+
+--- Top 10 Item Pairs ---
+ Rank                         PairLabel  Python_PairCount  SQL_PairCount  Support  Confidence_A_to_B   Lift
+    1        Tortilla Chips + Salsa Dip               100            100   0.0479             0.3846 2.9729
+    2      Arabica Coffee + Oat Milk 1L                80             80   0.0383             0.3404 2.9358
+    3      Pasta Penne + Marinara Sauce                83             83   0.0398             0.3281 2.6132
+    4    Artisan Bread + Organic Butter                73             73   0.0350             0.2694 2.4549
+    5          Greek Yogurt + Raw Honey                71             71   0.0340             0.2983 2.3494
+    6   Arabica Coffee + Dark Chocolate                61             61   0.0292             0.2596 2.2667
+    7     Rolled Oats + Organic Bananas                81             81   0.0388             0.2924 2.2437
+    8  Marinara Sauce + Olive Oil 500ml                65             65   0.0311             0.2481 2.1939
+    9           Rolled Oats + Raw Honey                74             74   0.0355             0.2671 2.1039
+   10 Artisan Bread + Avocado Twin Pack                56             56   0.0268             0.2066 1.8832
+
+--- 04_generate_charts.py ---
+[CHARTS] Saved Star Schema + 3 MBA charts to C:\Users\tript\Downloads\HCL Project\project_2_market_basket_analysis\outputs\charts
+

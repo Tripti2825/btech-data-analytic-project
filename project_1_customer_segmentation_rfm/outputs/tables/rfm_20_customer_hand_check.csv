@@ -1,0 +1,21 @@
+CustomerID,Segment,Manual_Recency,Model_Recency,Manual_Freq,Model_Freq,Manual_Monetary,Model_Monetary,Exact_Match
+CUST1013,At Risk,106,106,4,4,674.5,674.5,True
+CUST1040,At Risk,131,131,3,3,1413.89,1413.89,True
+CUST1046,At Risk,165,165,2,2,1036.44,1036.44,True
+CUST1048,At Risk,319,319,1,1,621.9,621.9,True
+CUST1004,Champions,1,1,14,14,3136.9,3136.9,True
+CUST1006,Champions,11,11,9,9,1861.88,1861.88,True
+CUST1008,Champions,3,3,8,8,2108.91,2108.91,True
+CUST1014,Champions,16,16,9,9,2710.41,2710.41,True
+CUST1002,Hibernating,163,163,2,2,113.99,113.99,True
+CUST1005,Hibernating,50,50,2,2,288.5,288.5,True
+CUST1007,Hibernating,144,144,1,1,170.0,170.0,True
+CUST1009,Hibernating,152,152,2,2,194.99,194.99,True
+CUST1001,Loyal Customers,88,88,3,3,1017.47,1017.47,True
+CUST1003,Loyal Customers,87,87,4,4,1223.92,1223.92,True
+CUST1010,Loyal Customers,86,86,3,3,595.96,595.96,True
+CUST1018,Loyal Customers,14,14,6,6,1036.44,1036.44,True
+CUST1011,Potential Loyalists,37,37,1,1,488.5,488.5,True
+CUST1019,Potential Loyalists,40,40,1,1,162.0,162.0,True
+CUST1041,Potential Loyalists,35,35,2,2,293.0,293.0,True
+CUST1043,Potential Loyalists,6,6,2,2,401.0,401.0,True

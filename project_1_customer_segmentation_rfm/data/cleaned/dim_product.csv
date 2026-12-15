@@ -1,0 +1,31 @@
+ProductID,ProductName,Category,UnitPrice
+SKU101,Wireless Mouse,Electronics,24.99
+SKU102,USB-C Hub,Electronics,39.5
+SKU103,Bluetooth Earbuds,Electronics,59.99
+SKU104,Mechanical Keyboard,Electronics,89.0
+SKU105,Webcam HD,Electronics,49.0
+SKU106,Portable SSD 500GB,Electronics,74.99
+SKU107,Stainless Kettle,Home & Kitchen,34.0
+SKU108,Air Fryer Liner,Home & Kitchen,14.5
+SKU109,French Press,Home & Kitchen,28.0
+SKU110,LED Desk Lamp,Home & Kitchen,32.5
+SKU111,Ceramic Mug Set,Home & Kitchen,22.0
+SKU112,Storage Organizer,Home & Kitchen,19.99
+SKU113,Cotton Hoodie,Fashion,45.0
+SKU114,Canvas Tote Bag,Fashion,18.0
+SKU115,Running Socks 3-Pack,Fashion,15.0
+SKU116,Denim Jacket,Fashion,79.0
+SKU117,Leather Belt,Fashion,29.5
+SKU118,Polarized Sunglasses,Fashion,35.0
+SKU119,Vitamin C Serum,Beauty,26.0
+SKU120,Hydrating Cleanser,Beauty,16.5
+SKU121,Sunscreen SPF 50,Beauty,21.0
+SKU122,Lip Balm Trio,Beauty,12.0
+SKU123,Hair Repair Mask,Beauty,24.0
+SKU124,Aloe Gel,Beauty,13.5
+SKU125,Yoga Mat,Sports,29.0
+SKU126,Resistance Bands,Sports,18.5
+SKU127,Insulated Bottle,Sports,25.0
+SKU128,Jump Rope,Sports,14.0
+SKU129,Gym Duffel Bag,Sports,48.0
+SKU130,Foam Roller,Sports,27.0

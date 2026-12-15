@@ -1,0 +1,11 @@
+Rank,ProductA_ID,ProductA,CategoryA,ProductB_ID,ProductB,CategoryB,PairLabel,Python_PairCount,Count_A,Count_B,Support,Confidence_A_to_B,Confidence_B_to_A,MaxConfidence,Lift,InvolvesRareItem,SQL_PairCount,CountDiff
+1,SKU216,Tortilla Chips,Snacks,SKU217,Salsa Dip,Snacks,Tortilla Chips + Salsa Dip,100,260,270,0.0479,0.3846,0.3704,0.3846,2.9729,False,100,0
+2,SKU206,Arabica Coffee,Beverages,SKU207,Oat Milk 1L,Beverages,Arabica Coffee + Oat Milk 1L,80,235,242,0.0383,0.3404,0.3306,0.3404,2.9358,False,80,0
+3,SKU210,Pasta Penne,Pantry,SKU211,Marinara Sauce,Pantry,Pasta Penne + Marinara Sauce,83,253,262,0.0398,0.3281,0.3168,0.3281,2.6132,False,83,0
+4,SKU201,Artisan Bread,Bakery & Dairy,SKU202,Organic Butter,Bakery & Dairy,Artisan Bread + Organic Butter,73,271,229,0.035,0.2694,0.3188,0.3188,2.4549,False,73,0
+5,SKU204,Greek Yogurt,Bakery & Dairy,SKU215,Raw Honey,Pantry,Greek Yogurt + Raw Honey,71,238,265,0.034,0.2983,0.2679,0.2983,2.3494,False,71,0
+6,SKU206,Arabica Coffee,Beverages,SKU218,Dark Chocolate,Snacks,Arabica Coffee + Dark Chocolate,61,235,239,0.0292,0.2596,0.2552,0.2596,2.2667,False,61,0
+7,SKU214,Rolled Oats,Pantry,SKU221,Organic Bananas,Fresh Produce,Rolled Oats + Organic Bananas,81,277,272,0.0388,0.2924,0.2978,0.2978,2.2437,False,81,0
+8,SKU211,Marinara Sauce,Pantry,SKU212,Olive Oil 500ml,Pantry,Marinara Sauce + Olive Oil 500ml,65,262,236,0.0311,0.2481,0.2754,0.2754,2.1939,False,65,0
+9,SKU214,Rolled Oats,Pantry,SKU215,Raw Honey,Pantry,Rolled Oats + Raw Honey,74,277,265,0.0355,0.2671,0.2792,0.2792,2.1039,False,74,0
+10,SKU201,Artisan Bread,Bakery & Dairy,SKU222,Avocado Twin Pack,Fresh Produce,Artisan Bread + Avocado Twin Pack,56,271,229,0.0268,0.2066,0.2445,0.2445,1.8832,False,56,0

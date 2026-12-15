@@ -1,0 +1,14 @@
+{
+  "raw_rows": 6077,
+  "imputed_missing_category": 40,
+  "removed_exact_duplicates": 126,
+  "dropped_missing_basketid": 40,
+  "dropped_missing_productid": 30,
+  "dropped_invalid_quantity_le_0": 30,
+  "dropped_invalid_unitprice_le_0": 30,
+  "collapsed_duplicate_basket_lines": 86,
+  "cleaned_basket_lines": 5735,
+  "distinct_valid_baskets": 2087,
+  "single_item_baskets": 449,
+  "multi_item_baskets": 1638
+}

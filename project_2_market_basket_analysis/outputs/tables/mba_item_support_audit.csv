@@ -1,0 +1,29 @@
+ProductID,BasketCount,ProductName,Category,ItemSupport,IsRareItem
+SKU214,277,Rolled Oats,Pantry,0.1327,False
+SKU221,272,Organic Bananas,Fresh Produce,0.1303,False
+SKU201,271,Artisan Bread,Bakery & Dairy,0.1299,False
+SKU217,270,Salsa Dip,Snacks,0.1294,False
+SKU215,265,Raw Honey,Pantry,0.127,False
+SKU211,262,Marinara Sauce,Pantry,0.1255,False
+SKU216,260,Tortilla Chips,Snacks,0.1246,False
+SKU210,253,Pasta Penne,Pantry,0.1212,False
+SKU207,242,Oat Milk 1L,Beverages,0.116,False
+SKU208,241,Green Tea Box,Beverages,0.1155,False
+SKU218,239,Dark Chocolate,Snacks,0.1145,False
+SKU204,238,Greek Yogurt,Bakery & Dairy,0.114,False
+SKU224,236,Cherry Tomatoes,Fresh Produce,0.1131,False
+SKU212,236,Olive Oil 500ml,Pantry,0.1131,False
+SKU206,235,Arabica Coffee,Beverages,0.1126,False
+SKU202,229,Organic Butter,Bakery & Dairy,0.1097,False
+SKU222,229,Avocado Twin Pack,Fresh Produce,0.1097,False
+SKU205,224,Cheddar Cheese,Bakery & Dairy,0.1073,False
+SKU223,219,Baby Spinach,Fresh Produce,0.1049,False
+SKU203,216,Whole Milk 1L,Bakery & Dairy,0.1035,False
+SKU209,210,Sparkling Water,Beverages,0.1006,False
+SKU219,202,Roasted Almonds,Snacks,0.0968,False
+SKU220,196,Granola Bar Pack,Snacks,0.0939,False
+SKU213,195,Basmati Rice 2kg,Pantry,0.0934,False
+SKU228,5,Kombucha Reserve,Specialty,0.0024,True
+SKU227,5,Matcha Ceremonial,Specialty,0.0024,True
+SKU226,4,Saffron Tin,Specialty,0.0019,True
+SKU225,4,Truffle Oil,Specialty,0.0019,True

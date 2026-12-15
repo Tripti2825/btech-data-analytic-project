@@ -1,0 +1,58 @@
+﻿
+--- 01_generate_raw_data.py ---
+[P4] Generated orders_raw.csv (4,449 rows) & returns_raw.csv (877 rows)
+
+Sample orders_raw:
+OrderLineID  OrderID CustomerID  OrderDate ProductID         ProductName    Category  SoldQty  UnitPrice
+    OL00803 ORD70400   CUST5566 2025-07-01    SKU311     Comfort Sandals    Footwear        3       34.0
+    OL02180 ORD71088   CUST5552 2025-01-11    SKU315  USB-C Fast Charger Electronics        2       29.0
+    OL01226 ORD70611   CUST5074 2025-01-30    SKU302 Cotton Crew T-Shirt     Apparel        3       22.0
+    OL04171 ORD72099   CUST5372 2025-06-24    SKU321 Wall Mirror 24-inch  Home Decor        4       76.0
+    OL03801 ORD71903   CUST5323 2025-03-25    SKU314 Smart Fitness Watch Electronics        2      129.0
+
+Sample returns_raw:
+ReturnID  OrderID ProductID ReturnDate  ReturnQty  RefundAmount     ReturnReason
+RET90711 ORD71947    SKU323 2025-04-04          1          28.0  Wrong Item Sent
+RET90735 ORD72021    SKU303 2025-09-15          1         118.0     Changed Mind
+RET90245 ORD70643    SKU308 2025-05-30          3         390.0 Size / Fit Issue
+RET90232 ORD70620    SKU323 2025-03-20          1          28.0 SIZE / FIT ISSUE
+RET90292 ORD70765    SKU318 2025-01-23          1          55.0 Size / Fit Issue
+
+--- 02_clean_and_transform.py ---
+[CLEAN] Product Returns Data Quality Summary:
+  - orders_raw_rows: 4449
+  - returns_raw_rows: 877
+  - orders_imputed_category: 15
+  - orders_removed_exact_duplicates: 78
+  - orders_dropped_invalid_or_missing: 50
+  - orders_cleaned_rows: 4321
+  - returns_removed_exact_duplicates: 32
+  - returns_dropped_invalid_or_missing: 30
+  - valid_matched_returns: 756
+  - orphan_return_rows: 59
+  - orphan_refund_exposure: 6730.0
+  - partial_return_rows: 214
+  - repeated_return_rows: 176
+
+--- 03_analysis_and_validation.py ---
+[RETURNS] Overall Unit Return Rate: 11.04% | SQL vs Python: 100% MATCH
+[RETURNS] 5-Product Manual Check: 5/5 EXACT MATCH | Orphan Returns Reported: 59
+
+--- Category Return Rates ---
+   Category  SoldQty  ReturnQty  GrossRevenue  RefundAmount  UnitReturnRatePct  RefundLeakagePct
+   Footwear     2694        360      228667.0       32887.0              13.36             14.38
+    Apparel     2728        323      165954.0       21474.0              11.84             12.94
+Electronics     2719        269      278453.0       31777.0               9.89             11.41
+ Home Decor     2653        240      122353.0       12406.0               9.05             10.14
+
+--- Top 5 Return Reasons ---
+ Rank        ReturnReason  ReturnEvents  ReturnedUnits  RefundAmount  ShareOfReturnsPct
+    1    Size / Fit Issue           206            334       27737.0              28.02
+    2 Defective / Damaged           168            258       21566.0              21.64
+    3    Not as Described           133            209       18688.0              17.53
+    4        Changed Mind           118            198       15860.0              16.61
+    5     Wrong Item Sent            63             90        6812.0               7.55
+
+--- 04_generate_charts.py ---
+[CHARTS] Saved Star Schema + 3 Returns charts to C:\Users\tript\Downloads\HCL Project\project_3_product_returns_refund_analysis\outputs\charts
+

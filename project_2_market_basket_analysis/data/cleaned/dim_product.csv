@@ -1,0 +1,29 @@
+ProductID,ProductName,Category,UnitPrice
+SKU201,Artisan Bread,Bakery & Dairy,4.5
+SKU202,Organic Butter,Bakery & Dairy,5.25
+SKU203,Whole Milk 1L,Bakery & Dairy,3.4
+SKU204,Greek Yogurt,Bakery & Dairy,4.8
+SKU205,Cheddar Cheese,Bakery & Dairy,6.1
+SKU206,Arabica Coffee,Beverages,11.5
+SKU207,Oat Milk 1L,Beverages,4.2
+SKU208,Green Tea Box,Beverages,5.9
+SKU209,Sparkling Water,Beverages,2.99
+SKU210,Pasta Penne,Pantry,3.2
+SKU211,Marinara Sauce,Pantry,4.75
+SKU212,Olive Oil 500ml,Pantry,12.99
+SKU213,Basmati Rice 2kg,Pantry,8.5
+SKU214,Rolled Oats,Pantry,4.1
+SKU215,Raw Honey,Pantry,7.8
+SKU216,Tortilla Chips,Snacks,3.9
+SKU217,Salsa Dip,Snacks,4.4
+SKU218,Dark Chocolate,Snacks,4.6
+SKU219,Roasted Almonds,Snacks,7.5
+SKU220,Granola Bar Pack,Snacks,5.2
+SKU221,Organic Bananas,Fresh Produce,2.5
+SKU222,Avocado Twin Pack,Fresh Produce,4.9
+SKU223,Baby Spinach,Fresh Produce,3.6
+SKU224,Cherry Tomatoes,Fresh Produce,3.8
+SKU225,Truffle Oil,Specialty,24.99
+SKU226,Saffron Tin,Specialty,29.5
+SKU227,Matcha Ceremonial,Specialty,22.0
+SKU228,Kombucha Reserve,Specialty,9.99

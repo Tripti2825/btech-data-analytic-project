@@ -1,0 +1,42 @@
+﻿
+--- 01_generate_raw_data.py ---
+[P4] Generated raw dataset: C:\Users\tript\Downloads\HCL Project\project_1_customer_segmentation_rfm\data\raw\online_retail_raw.csv
+[P4] Total raw rows: 7,242 | Columns: ['InvoiceNo', 'CustomerID', 'InvoiceDate', 'ProductID', 'ProductName', 'Category', 'Country', 'Quantity', 'UnitPrice', 'OrderStatus']
+InvoiceNo CustomerID         InvoiceDate ProductID        ProductName    Category        Country  Quantity  UnitPrice OrderStatus
+INV500207   CUST1047 2025-11-12 14:37:00    SKU106 Portable SSD 500GB Electronics            USA         2      74.99   Completed
+INV501657   CUST1355 2025-02-19 16:03:00    SKU120 Hydrating Cleanser      Beauty            USA         1      16.50   Completed
+INV501500   CUST1326 2025-12-04 17:31:00    SKU123   Hair Repair Mask      Beauty          India         2      24.00   Completed
+INV500586   CUST1129 2025-12-27 12:48:00    SKU124           Aloe Gel      Beauty United Kingdom         5      13.50   Completed
+INV501190   CUST1256 2025-09-15 20:24:00    SKU123   Hair Repair Mask      Beauty          India         4      24.00   Completed
+
+--- 02_clean_and_transform.py ---
+[CLEAN] Data Quality Audit Summary:
+  - raw_rows: 7242
+  - imputed_missing_category: 35
+  - removed_exact_duplicates: 108
+  - dropped_missing_customer_id: 90
+  - dropped_invalid_or_missing_date: 40
+  - dropped_invalid_unit_price: 30
+  - dropped_invalid_quantity: 25
+  - cleaned_rows: 6949
+  - completed_rows: 6825
+  - refund_rows: 124
+  - distinct_customers: 599
+  - distinct_completed_invoices: 2815
+
+--- 03_analysis_and_validation.py ---
+[RFM] Scored 599 customers into 5 non-empty segments.
+[RFM] SQL NTILE(5) vs Python parity: 100% MATCH
+[RFM] 20-Customer Hand Check: 20/20 EXACT MATCH
+
+--- Segment Summary ---
+            Segment  CustomerCount  AvgRecencyDays  AvgFrequency  TotalRevenue  AvgMonetary  SingleOrderCustomers  CustomersWithRefunds  CustomerSharePct  RevenueSharePct
+          Champions            176           11.68          9.76     409936.66      2329.19                     0                    54             29.38            62.12
+    Loyal Customers            111           48.47          4.37     113021.94      1018.22                     0                    16             18.53            17.13
+            At Risk             88          159.53          3.55      78095.97       887.45                     4                    17             14.69            11.83
+        Hibernating            202          171.94          1.31      51623.68       255.56                   139                    12             33.72             7.82
+Potential Loyalists             22           25.68          1.64       7236.84       328.95                     8                     1              3.67             1.10
+
+--- 04_generate_charts.py ---
+[CHARTS] Saved Star Schema + 3 RFM charts to C:\Users\tript\Downloads\HCL Project\project_1_customer_segmentation_rfm\outputs\charts
+
